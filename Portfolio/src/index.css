@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-black-navy: #0b0f19;
+  --color-accent-purple: #a855f7;
+  --color-accent-cyan: #06b6d4;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-black-navy);
+    color: #e2e8f0;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .section-padding {
+    @apply py-28;
+  }
+
+  .container-custom {
+    @apply max-w-6xl mx-auto px-8;
+  }
+
+  .grid-custom {
+    @apply grid gap-12;
+  }
+
+  .card-custom {
+    @apply p-8 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm transition-transform duration-300;
+  }
+}
